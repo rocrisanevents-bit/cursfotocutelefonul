@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curs Foto cu Telefonul — Florina</title>
+  <meta name="description" content="Fotografie cu telefonul, explicată pe înțelesul tău. Cursuri online, workshop live în Timișoara și mentorat 1–1.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    .glass { backdrop-filter: blur(8px); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-neutral-50 text-neutral-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-black/5 bg-white/80 glass">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3">
+        <a href="#top" class="flex items-center gap-2">
+          <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-black text-white">
+            <!-- Camera icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7h4l2-3h4l2 3h4v13H4z"/><circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <p class="text-sm font-semibold">Curs Foto cu Telefonul</p>
+            <p class="text-xs text-black/60">by Florina Crișan</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-1">
+          <a href="#cursuri" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Cursuri</a>
+          <a href="#programa" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Programă</a>
+          <a href="#rezultate" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Rezultate</a>
+          <a href="#preturi" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Înscrieri</a>
+          <a href="#contact" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Contact</a>
+        </nav>
+        <a href="#contact" class="hidden md:inline-flex rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Înscrie-te</a>
+        <button id="menuBtn" class="md:hidden rounded-xl px-3 py-2" aria-label="menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-black/5">
+      <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-2 flex flex-col">
+        <a href="#cursuri" class="rounded-xl px-3 py-2 text-left text-sm font-medium text-black/70 hover:bg-black/5">Cursuri</a>
+        <a href="#programa" class="rounded-xl px-3 py-2 text-left text-sm font-medium text-black/70 hover:bg-black/5">Programă</a>
+        <a href="#rezultate" class="rounded-xl px-3 py-2 text-left text-sm font-medium text-black/70 hover:bg-black/5">Rezultate</a>
+        <a href="#preturi" class="rounded-xl px-3 py-2 text-left text-sm font-medium text-black/70 hover:bg-black/5">Înscrieri</a>
+        <a href="#contact" class="rounded-xl px-3 py-2 text-left text-sm font-medium text-black/70 hover:bg-black/5">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 items-center gap-8 py-16 sm:py-24 md:grid-cols-2">
+        <div class="animate-[fadein_0.6s_ease]">
+          <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-black text-white px-3 py-1 text-xs font-semibold">
+            Învață foto cu telefonul — simplu și practic
+          </p>
+          <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl">
+            Fotografie cu telefonul, <span class="underline decoration-wavy decoration-2 underline-offset-4">explicată pe înțelesul tău</span>
+          </h1>
+          <p class="mt-4 max-w-xl text-base text-black/70">
+            Sunt Florina, fotograf și trainer. Îți arăt cum să faci poze WOW cu iPhone sau Android: portrete, produse, locații și stories care arată profi — fără echipament scump.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#rezultate" class="rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Vezi rezultate</a>
+            <a href="#preturi" class="rounded-xl bg-white text-black ring-1 ring-black/10 px-4 py-2 text-sm font-semibold">Înscrie-te</a>
+          </div>
+          <div class="mt-6 flex items-center gap-6 text-sm text-black/60">
+            <div class="flex items-center gap-2">✔ Pentru începători & intermediari</div>
+            <div class="flex items-center gap-2">✔ Exerciții practice + feedback</div>
+            <div class="flex items-center gap-2">✔ Suport în grup privat</div>
+          </div>
+        </div>
+        <div class="animate-[fadein_0.6s_ease_0.1s_both]">
+          <div class="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1600&auto=format&fit=crop" alt="Phone photography setup" class="h-full w-full object-cover"/>
+            <div class="absolute inset-0 bg-gradient-to-tr from-black/20 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 rounded-xl bg-white/80 px-4 py-2 text-sm font-medium glass">
+              Online · Workshop în Timișoara
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="cursuri" class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <p class="mb-2 inline-block rounded-full bg-black/5 px-3 py-1 text-xs font-semibold tracking-wider text-black/60">Cursuri</p>
+        <h2 class="text-3xl font-bold sm:text-4xl">Învață fotografia cu telefonul</h2>
+        <p class="mt-3 text-base text-black/70">De la primele setări la compoziție, lumină, editare și conținut care vinde.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <div class="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-black text-white">🎯</div>
+          <h3 class="text-lg font-semibold">Curs Online (începători)</h3>
+          <p class="text-sm text-black/70">3 module video + 1 sesiune live Q&A. Înveți rapid baza corectă.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✔ Setări iPhone/Android</li>
+            <li>✔ Lumină & compoziție</li>
+            <li>✔ Editare pe telefon</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <div class="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-black text-white">📸</div>
+          <h3 class="text-lg font-semibold">Workshop Live (Timișoara)</h3>
+          <p class="text-sm text-black/70">5 ore practice, grup mic. Pozezi modele/produse la fața locului.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✔ Exerciții ghidate</li>
+            <li>✔ Feedback pe loc</li>
+            <li>✔ Mini-proiect personal</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <div class="mb-2 inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-black text-white">🧠</div>
+          <h3 class="text-lg font-semibold">Mentorat 1–1 (online)</h3>
+          <p class="text-sm text-black/70">Ședințe personalizate pe nișa ta: portret, produse, Horeca, social media.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✔ Audit cont/brand</li>
+            <li>✔ Plan conținut 30 zile</li>
+            <li>✔ Preseturi & workflow</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Syllabus -->
+  <section id="programa" class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <p class="mb-2 inline-block rounded-full bg-black/5 px-3 py-1 text-xs font-semibold tracking-wider text-black/60">Programă</p>
+        <h2 class="text-3xl font-bold sm:text-4xl">Ce înveți</h2>
+        <p class="mt-3 text-base text-black/70">Structură clară, exerciții concrete și suport după curs.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <h3 class="text-lg font-semibold">Modulul 1 — Bază</h3>
+          <p class="text-sm text-black/70">Setări, stabilizare, rezoluție, formate.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Focus, expunere, balans de alb</li>
+            <li>• Compoziție (regula treimilor, linii)</li>
+            <li>• Lumină: naturală vs artificială</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <h3 class="text-lg font-semibold">Modulul 2 — Practică</h3>
+          <p class="text-sm text-black/70">Portret, produse, food & locații.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Setări & cadre pentru fiecare nișă</li>
+            <li>• Poziționare subiect / fundal</li>
+            <li>• Accesorii mici care ajută mult</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <h3 class="text-lg font-semibold">Modulul 3 — Editare & Social</h3>
+          <p class="text-sm text-black/70">Workflow rapid doar pe telefon.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>• Editare în Lightroom/VSCO/CapCut</li>
+            <li>• Export pentru feed, stories, site</li>
+            <li>• Plan de conținut 30 zile</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section id="rezultate" class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <p class="mb-2 inline-block rounded-full bg-black/5 px-3 py-1 text-xs font-semibold tracking-wider text-black/60">Exemple</p>
+        <h2 class="text-3xl font-bold sm:text-4xl">Rezultate cursanți</h2>
+        <p class="mt-3 text-base text-black/70">Înainte vs După + imagini realizate la workshop.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" alt="Înainte" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Înainte</span>
+        </div>
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="După" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">După</span>
+        </div>
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?q=80&w=1200&auto=format&fit=crop" alt="Food" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Food</span>
+        </div>
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1514517220031-66ee4be0b0cc?q=80&w=1200&auto=format&fit=crop" alt="Portret" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Portret</span>
+        </div>
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Horeca" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Horeca</span>
+        </div>
+        <div class="group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1519999482648-25049ddd37b1?q=80&w=1200&auto=format&fit=crop" alt="Produse" class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"/>
+          <span class="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">Produse</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="preturi" class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <p class="mb-2 inline-block rounded-full bg-black/5 px-3 py-1 text-xs font-semibold tracking-wider text-black/60">Înscrieri</p>
+        <h2 class="text-3xl font-bold sm:text-4xl">Pachete curs</h2>
+        <p class="mt-3 text-base text-black/70">Alege varianta potrivită ție. Locurile la workshop sunt limitate.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <h3 class="text-lg font-semibold">START Online</h3>
+          <p class="text-sm text-black/70">Curs video pentru început</p>
+          <div class="my-4 text-3xl font-extrabold">199 lei</div>
+          <ul class="space-y-2 text-sm">
+            <li>✔ 3 module x 45 min</li>
+            <li>✔ Ghid PDF + checklist</li>
+            <li>✔ Grup privat 30 zile</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Începe acum</a>
+        </div>
+        <div class="rounded-2xl border-2 border-black p-6 bg-white">
+          <h3 class="text-lg font-semibold">Workshop Live</h3>
+          <p class="text-sm text-black/70">Timișoara – practică intensivă</p>
+          <div class="my-4 text-3xl font-extrabold">490 lei</div>
+          <ul class="space-y-2 text-sm">
+            <li>✔ 5 ore + pauză</li>
+            <li>✔ Model/produse incluse</li>
+            <li>✔ Feedback pe portofoliu</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Rezervă loc</a>
+        </div>
+        <div class="rounded-2xl border border-black/10 p-6 bg-white">
+          <h3 class="text-lg font-semibold">Mentorat 1–1</h3>
+          <p class="text-sm text-black/70">Personalizat pe nișa ta</p>
+          <div class="my-4 text-3xl font-extrabold">350 lei/oră</div>
+          <ul class="space-y-2 text-sm">
+            <li>✔ Audit & plan personal</li>
+            <li>✔ Preseturi & workflow</li>
+            <li>✔ Follow-up 14 zile</li>
+          </ul>
+          <a href="#contact" class="mt-6 inline-block w-full text-center rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Programează sesiunea</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 sm:py-24">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <p class="mb-2 inline-block rounded-full bg-black/5 px-3 py-1 text-xs font-semibold tracking-wider text-black/60">Hai să începem</p>
+        <h2 class="text-3xl font-bold sm:text-4xl">Înscrie-te la curs</h2>
+        <p class="mt-3 text-base text-black/70">Răspund rapid pe WhatsApp sau email.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div class="rounded-2xl border border-black/10 bg-white p-6">
+          <h3 class="text-lg font-semibold">Formular de înscriere</h3>
+          <p class="text-sm text-black/70">Alege tipul cursului și spune-mi nivelul tău. Îți trimit detaliile pe email.</p>
+          <form id="signupForm" class="mt-4 space-y-4">
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <input required placeholder="Nume" class="w-full rounded-xl border border-black/10 px-3 py-2" />
+              <input required type="email" placeholder="Email" class="w-full rounded-xl border border-black/10 px-3 py-2" />
+            </div>
+            <textarea rows="5" placeholder="Ce tip de curs vrei? (Online/Workshop/Mentorat) + nivelul tău + obiectivul." class="w-full rounded-xl border border-black/10 px-3 py-2"></textarea>
+            <button type="submit" class="w-full rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Trimite</button>
+          </form>
+          <p class="mt-3 text-xs text-black/60">* Poți conecta ușor cu Formspree, Getform, Netlify Forms sau un backend propriu.</p>
+        </div>
+        <div class="space-y-6">
+          <div class="rounded-2xl border border-black/10 bg-white p-6 text-sm">
+            <div class="flex items-center gap-2"><span>✉️</span> rocrisanevents@gmail.com</div>
+            <div class="flex items-center gap-2"><span>📞</span> +0724 790 877</div>
+            <div class="flex items-center gap-2"><span>📍</span> Timișoara · Online & Workshop live</div>
+            <a href="https://www.instagram.com/" target="_blank" class="inline-flex items-center gap-2 text-black underline underline-offset-4 mt-2">Instagram</a>
+          </div>
+          <div class="rounded-2xl border border-black/10 bg-white p-6">
+            <h3 class="text-lg font-semibold">Ce primești</h3>
+            <p class="text-sm text-black/70">Acces pe viață la materialele video (pentru cursul online), upgrade gratuit la edițiile viitoare și suport în grup 30 de zile.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-black/5 py-10 text-sm">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center justify-between gap-4 sm:flex-row">
+        <p>© <span id="year"></span> Curs Foto cu Telefonul — Toate drepturile rezervate.</p>
+        <div class="flex items-center gap-3">
+          <a href="#top" class="rounded-xl px-3 py-2 hover:bg-black/5">Sus</a>
+          <a href="#" class="rounded-xl px-3 py-2 hover:bg-black/5">Politica de confidențialitate</a>
+          <a href="#" class="rounded-xl px-3 py-2 hover:bg-black/5">Termeni</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    document.getElementById('signupForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Mulțumesc! Te voi contacta cu detaliile de acces.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
