@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curs Foto cu Telefonul — Florina</title>
+  <meta name="description" content="Fotografie cu telefonul, explicată pe înțelesul tău. Cursuri online, workshop live în Timișoara și mentorat 1–1.">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial; }
+    .glass { backdrop-filter: blur(8px); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-neutral-50 text-neutral-900">
+  <header class="sticky top-0 z-50 border-b border-black/5 bg-white/80 glass">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3">
+        <a href="#top" class="flex items-center gap-2">
+          <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-black text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7h4l2-3h4l2 3h4v13H4z"/><circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <p class="text-sm font-semibold">Curs Foto cu Telefonul</p>
+            <p class="text-xs text-black/60">by Florina Crișan</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-1">
+          <a href="#cursuri" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Cursuri</a>
+          <a href="#programa" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Programă</a>
+          <a href="#rezultate" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Rezultate</a>
+          <a href="#preturi" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Înscrieri</a>
+          <a href="#contact" class="rounded-xl px-3 py-2 text-sm font-medium text-black/70 hover:text-black">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+    <h1 class="text-4xl font-extrabold">Fotografie cu telefonul, explicată pe înțelesul tău</h1>
+    <p class="mt-4 text-black/70 max-w-2xl">Site final cu formular integrat (mailto fallback) și secțiunile gata de folosit.</p>
+
+    <section id="contact" class="mt-12">
+      <h2 class="text-2xl font-bold mb-4">Înscrie-te la curs</h2>
+      <form id="signupForm" class="space-y-4 max-w-xl">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <input id="name" name="name" required placeholder="Nume" class="w-full rounded-xl border border-black/10 px-3 py-2" />
+          <input id="email" name="email" required type="email" placeholder="Email" class="w-full rounded-xl border border-black/10 px-3 py-2" />
+        </div>
+        <select id="course" name="course" required class="w-full rounded-xl border border-black/10 px-3 py-2">
+          <option value="">Tip de curs</option>
+          <option>Online</option>
+          <option>Workshop</option>
+          <option>Mentorat</option>
+        </select>
+        <textarea id="message" name="message" rows="4" placeholder="Mesaj / Obiectiv (opțional)" class="w-full rounded-xl border border-black/10 px-3 py-2"></textarea>
+        <button type="submit" class="w-full rounded-xl bg-black text-white px-4 py-2 text-sm font-semibold">Trimite înscrierea</button>
+        <p id="thanks" class="hidden mt-3 rounded-xl bg-green-50 p-3 text-green-800">Mulțumesc, te vom contacta în curând!</p>
+      </form>
+      <p class="mt-2 text-xs text-black/60">* Poți înlocui mailto cu Formspree foarte ușor (îți spun cum).</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-black/5 py-10 text-sm">
+    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <p>© <span id="year"></span> Curs Foto cu Telefonul</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const form = document.getElementById('signupForm');
+    const thanks = document.getElementById('thanks');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('name').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        course: document.getElementById('course').value,
+        message: document.getElementById('message').value.trim(),
+        _subject: "Nouă înscriere la Curs Foto cu Telefonul"
+      };
+      const body = `Nume: ${encodeURIComponent(data.name)}%0AEmail: ${encodeURIComponent(data.email)}%0ATip de curs: ${encodeURIComponent(data.course)}%0AMesaj: ${encodeURIComponent(data.message)}`;
+      const mailto = `mailto:rocrisanevents@gmail.com?subject=${encodeURIComponent(data._subject)}&body=${body}`;
+      window.location.href = mailto;
+      form.reset();
+      thanks.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
